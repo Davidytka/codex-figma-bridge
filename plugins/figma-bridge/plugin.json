@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "figma-bridge",
+  "version": "1.0.0",
+  "description": "Work with live Figma frames through the local Codex Scripter bridge."
+}
