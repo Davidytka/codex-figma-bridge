@@ -1,0 +1,42 @@
+{
+  "type": "frame",
+  "name": "Fieldnotes · Landing",
+  "width": 1040,
+  "height": 640,
+  "fill": "#F8F5EC",
+  "children": [
+    { "type": "text", "name": "Wordmark", "x": 56, "y": 45, "size": 20, "style": "Bold", "fill": "#212921", "text": "Fieldnotes" },
+    { "type": "rect", "name": "Divider", "x": 56, "y": 87, "width": 928, "height": 1, "fill": "#D6D8C8" },
+    { "type": "text", "name": "Headline", "x": 56, "y": 178, "width": 480, "size": 64, "style": "Bold", "fill": "#212921", "text": "Make room for\nbetter ideas." },
+    { "type": "text", "name": "Description", "x": 56, "y": 370, "width": 390, "size": 22, "fill": "#3D5142", "text": "A quiet place to collect observations and turn them into your next project." },
+    {
+      "type": "frame",
+      "name": "Primary action",
+      "x": 56,
+      "y": 474,
+      "width": 164,
+      "height": 50,
+      "fill": "#243E34",
+      "radius": 8,
+      "children": [
+        { "type": "text", "name": "Label", "x": 19, "y": 15, "size": 16, "style": "Bold", "fill": "#F8F5EC", "text": "Start a notebook" }
+      ]
+    },
+    {
+      "type": "frame",
+      "name": "Illustration",
+      "x": 570,
+      "y": 130,
+      "width": 414,
+      "height": 438,
+      "fill": "#DDE6CE",
+      "radius": 16,
+      "children": [
+        { "type": "rect", "name": "Notebook shadow", "x": 102, "y": 79, "width": 230, "height": 304, "radius": 10, "fill": "#B1C4A9" },
+        { "type": "rect", "name": "Cover", "x": 87, "y": 67, "width": 230, "height": 304, "radius": 10, "fill": "#345947" },
+        { "type": "text", "name": "Cover title", "x": 116, "y": 122, "size": 25, "style": "Bold", "fill": "#F8F5EC", "text": "Fieldnotes" },
+        { "type": "rect", "name": "Cover rule", "x": 116, "y": 170, "width": 42, "height": 2, "fill": "#DDE6CE" }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ description: Read, export, import, and manage live Figma frames through the loca
 
 # Figma Bridge
 
-Use the bridge commands for canvas operations. In the bridge workspace, run `node figma.mjs`. From another workspace, resolve the bridge root from `marketplaceSource.source` in `codex plugin list --marketplace figma-local --json`, then run that root's `figma.mjs` by absolute path. Keep generated JSON in the user's working folder. Read `README.md` in the bridge root for the full command list.
+Use the bridge commands for canvas operations. In the bridge workspace, run `node figma.mjs`. From another workspace, use `FIGMA_BRIDGE_ROOT` if set, or find the local bridge checkout in the installed plugin entries from `codex plugin list --json`. Verify that the root contains `figma.mjs`, then invoke it by absolute path. Keep generated JSON in the user's working folder. Read `README.md` in the bridge root for the full command list.
 
 ## Find the source
 

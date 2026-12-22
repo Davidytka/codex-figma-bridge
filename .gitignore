@@ -1,0 +1,8 @@
+.bridge/
+node_modules/
+codex-scripter/build/
+macos/Figma Bridge Control.app/Contents/MacOS/
+macos/Figma Bridge Control.app/Contents/_CodeSignature/
+FigmaBridge.exe
+exports/
+.DS_Store

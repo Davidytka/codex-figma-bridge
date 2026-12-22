@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      margin: 0;
+      padding: 18px;
+      background: var(--figma-color-bg, #fff);
+      color: var(--figma-color-text, #222);
+      font: 13px/1.45 system-ui, sans-serif;
+    }
+    p { margin: 0 0 15px; }
+    #status { font-weight: 600; }
+    [data-state="ready"] { color: var(--figma-color-text-success, #16805a); }
+    #page { margin-top: -9px; color: var(--figma-color-text-secondary, #616161); }
+    button {
+      font: inherit;
+      border: 1px solid var(--figma-color-border, #ccc);
+      background: var(--figma-color-bg-secondary, #f8f8f8);
+      color: inherit;
+      border-radius: 6px;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+    button:disabled { opacity: .6; cursor: default; }
+  </style>
+</head>
+<body>
+  <p id="status" role="status">Подключаю локальный мост…</p>
+  <p id="page" hidden></p>
+  <button id="editor" type="button">Открыть редактор скриптов</button>
+  <script>
+    const status = document.getElementById("status");
+    const page = document.getElementById("page");
+    const editor = document.getElementById("editor");
+    window.addEventListener("message", (event) => {
+      if (event.data?.pluginMessage?.type !== "status") return;
+      const state = event.data.pluginMessage;
+      status.textContent = state.text;
+      status.dataset.state = state.state;
+      page.textContent = state.page || "";
+      page.hidden = !state.page;
+    });
+    editor.addEventListener("click", () => {
+      editor.disabled = true;
+      parent.postMessage({ pluginMessage: { type: "open-editor" } }, "*");
+    });
+    parent.postMessage({ pluginMessage: { type: "panel-ready" } }, "*");
+  </script>
+</body>
+</html>

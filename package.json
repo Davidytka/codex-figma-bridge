@@ -1,0 +1,10 @@
+{
+  "name": "codex-figma-bridge",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix codex-scripter --ignore-scripts --no-audit --no-fund && node build-codex-scripter.mjs",
+    "start": "node figma.mjs serve",
+    "build:macos": "bash macos/build-control.sh"
+  }
+}
